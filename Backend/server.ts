@@ -4,7 +4,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 import routernv from "./Routers/Nhanvien";
-import routerdg from "./Routers/Docgia";
+import routerdg from "./Routers/DocGia";
 import routersach from "./Routers/Sach";
 
 dotenv.config();
